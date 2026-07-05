@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1d0119_001.yaml, hash: 'sha256:45d3bc70363e196a1b8dfcc640a9ea4671219bcfcf609d4c0575be04aafe9dea'}
+  - {seq: 1, filename: KR1d0119_001.yaml, hash: 'sha256:dd06ab6fdbdb47498eb822baed64c33bd4e0e36492f7996ffc99d6e56d4f01c2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1d0119_001.markers.yaml, hash: 'sha256:d4771783b1787d09234f93aab55d57334f1ae1c925705a940a40162a205cf9a5'}
+  - {seq: 1, role: markers, filename: assets/KR1d0119_001.markers.yaml, hash: 'sha256:b99d6145c209cffbeee4519bf23fe18da90fb227b2d75e89c307d93d33855a98'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 葛氏喪服變除
   type: section
   level: 1
-hash: sha256:7ab04b21c0e57c82fe1fcbf4c8e02c09cfff712c55606288cce2e534729820a1
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7515e9826e15d175ced11731c31fd25644bc06c985bc7ba22a962bbc52876e83
