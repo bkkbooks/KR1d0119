@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1d0119/v1
 canonical_location: https://kanripo.org/bkk/KR1d0119/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 葛氏喪服變除一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1d0119_001.yaml, hash: 'sha256:dd06ab6fdbdb47498eb822baed64c33bd4e0e36492f7996ffc99d6e56d4f01c2'}
+  - {seq: 1, filename: KR1d0119_001.yaml, hash: 'sha256:59482a7bbee113852bc925a3448d3245683817965ec64d326b128703f1abf14a'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1d0119_001.markers.yaml, hash: 'sha256:b99d6145c209cffbeee4519bf23fe18da90fb227b2d75e89c307d93d33855a98'}
+  - {seq: 1, role: markers, filename: assets/KR1d0119_001.markers.yaml, hash: 'sha256:7c0c132d0522b927b5a23192731ac2ec17d9ec585f3706c3daf8daff0f626512'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 葛氏喪服變除
   type: section
   level: 1
-hash: sha256:7515e9826e15d175ced11731c31fd25644bc06c985bc7ba22a962bbc52876e83
+hash: sha256:ce21f37e1f181a79a5528e96a854b8215cea54f07c9c5c46f5fa4f80806948ce
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
